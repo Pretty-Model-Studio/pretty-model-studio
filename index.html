@@ -1,129 +1,102 @@
 <!DOCTYPE html>
 <html lang="ru">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Pretty Model — Работа веб моделью</title>
+  <meta charset="UTF-8">
+  <title>Работа вебкам моделью на дому без опыта — онлайн студия Pretty Model</title>
+  <meta name="description" content="Онлайн вебкам студия Pretty Model — работа на дому для девушек без опыта. Высокий доход, обучение, безопасная удалённая работа вебкам моделью с выплатами до 85%.">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="index, follow">
 
-<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;700&display=swap" rel="stylesheet">
+  <!-- SEO: ключевые слова -->
+  <meta name="keywords" content="вебкам модель, работа на дому, без опыта, удалённая работа для девушек, онлайн вебкам студия, работа вебкам моделью, Pretty Model Studio">
 
-<style>
-*{margin:0;padding:0;box-sizing:border-box}
-body{
-  font-family:'Manrope',sans-serif;
-  background: linear-gradient(135deg,#1a2141,#30305f);
-  color:#FEF7FB;
-}
+  <!-- Open Graph -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Pretty Model — работа вебкам моделью на дому для девушек без опыта">
+  <meta property="og:description" content="Удалённая работа для девушек вебкам моделью без опыта. Обучение, поддержка, выплаты до 85%, доход от 30 000 ₽ в первые недели и до 1 500 000 ₽ в месяц для опытных моделей.">
+  <meta property="og:url" content="https://pretty-model-studio.github.io/pretty-model-studio/">
+  <meta property="og:site_name" content="Pretty Model Studio">
 
-.container{padding:20px;max-width:900px;margin:auto}
+  <!-- Twitter -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Работа вебкам моделью на дому — Pretty Model">
+  <meta name="twitter:description" content="Онлайн вебкам студия Pretty Model — удалённая работа для девушек без опыта, обучение и высокий доход.">
 
-h1{font-size:32px;margin-bottom:15px}
-h2{font-size:22px;margin:25px 0 15px}
-p{opacity:.9;line-height:1.5;margin-bottom:15px}
+  <!-- Canonical -->
+  <link rel="canonical" href="https://pretty-model-studio.github.io/pretty-model-studio/">
 
-.hero{
-  text-align:center;
-  padding:60px 20px;
-  background: linear-gradient(135deg,#9300BC,#F460B5);
-  border-radius:20px;
-  margin-bottom:25px;
-  animation:fadeIn 1s ease;
-}
+  <!-- Favicon (при необходимости замените ссылки) -->
+  <link rel="icon" href="/favicon.ico">
 
-.btn{
-  display:inline-block;
-  margin-top:20px;
-  padding:15px 25px;
-  border-radius:12px;
-  background: linear-gradient(135deg,#F460B5,#6300D4);
-  color:white;
-  text-decoration:none;
-  font-weight:700;
-  transition:.3s;
-}
+  <style>
+    :root {
+      --bg: #0f0e10;
+      --bg-alt: #18171a;
+      --accent: #f9b233;
+      --accent-soft: rgba(249, 178, 51, 0.12);
+      --text: #f6f5f7;
+      --text-muted: #a4a3aa;
+      --danger: #ff4477;
+      --radius: 14px;
+      --transition: 180ms ease-out;
+      --max-width: 1040px;
+    }
 
-.btn:hover{
-  transform:scale(1.05);
-}
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
 
-.card{
-  background:#1a2141;
-  padding:20px;
-  border-radius:16px;
-  margin-bottom:15px;
-  animation:fadeUp 0.6s ease;
-}
+    html {
+      scroll-behavior: smooth;
+    }
 
-ul{padding-left:18px}
-li{margin-bottom:10px}
+    body {
+      font-family: system-ui, -apple-system, BlinkMacSystemFont, "SF Pro Text", "Segoe UI", sans-serif;
+      background: radial-gradient(circle at top, #24212b 0, #0b0a0d 52%, #050507 100%);
+      color: var(--text);
+      line-height: 1.6;
+    }
 
-.cta{
-  text-align:center;
-  padding:40px 20px;
-}
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
 
-@keyframes fadeIn{
-  from{opacity:0;transform:translateY(20px)}
-  to{opacity:1}
-}
+    main {
+      max-width: var(--max-width);
+      margin: 0 auto;
+      padding: 24px 16px 64px;
+    }
 
-@keyframes fadeUp{
-  from{opacity:0;transform:translateY(30px)}
-  to{opacity:1}
-}
-</style>
-</head>
+    header.site-header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      padding: 10px 16px 24px;
+      max-width: var(--max-width);
+      margin: 0 auto;
+    }
 
-<body>
+    .logo {
+      font-weight: 700;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      font-size: 14px;
+    }
 
-<div class="container">
-
-<div class="hero">
-  <h1>💋 Работа веб-моделью из дома</h1>
-  <p>Стабильный доход в долларах без офисов и начальников</p>
-  <a href="https://t.me/PrettyModel_bot?start=6915aa8ed2fd8f74ca0719f2" class="btn">Откликнуться</a>
-</div>
-
-<div class="card">
-  <h2>🌸 Почему это хорошая работа</h2>
-  <p>Ты зарабатываешь за внимание, общение и харизму.</p>
-  <p>Прокачаешь английский, психологию и навыки общения.</p>
-  <p>Начнёшь жить без “дожить до зарплаты”.</p>
-</div>
-
-<div class="card">
-  <h2>💎 Что ты получаешь</h2>
-  <ul>
-    <li>Доход от 1000$ до 3000$ в месяц</li>
-    <li>Стабильные выплаты в долларах</li>
-    <li>Путешествия и свободу</li>
-    <li>Обучение и поддержку</li>
-    <li>Рост дохода и навыков</li>
-  </ul>
-</div>
-
-<div class="card">
-  <h2>💬 Что важно</h2>
-  <ul>
-    <li>Ответственность</li>
-    <li>Готовность работать 6–8 часов</li>
-    <li>Желание расти и зарабатывать</li>
-  </ul>
-</div>
-
-<div class="card">
-  <h2>🌿 Атмосфера</h2>
-  <p>Без токсичности и давления.</p>
-  <p>Работаешь из дома и видишь реальный рост дохода.</p>
-</div>
-
-<div class="cta">
-  <h2>🚀 Готова начать?</h2>
-  <p>Напиши нам — покажем, как выйти на стабильный доход</p>
-  <a href="https://t.me/PrettyModel_bot?start=6915aa8ed2fd8f74ca0719f2" class="btn">Начать сейчас</a>
-</div>
-
-</div>
-
-</body>
-</html>
+    .logo-mark {
+      width: 24px;
+      height: 24px;
+      border-radius: 999px;
+      background: conic-gradient(from 200deg, #f9b233, #ff5f8a, #b763ff, #f9b233);
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 14px;
+      color: 
