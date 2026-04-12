@@ -99,4 +99,636 @@
       align-items: center;
       justify-content: center;
       font-size: 14px;
-      color: 
+      color: #08070a;
+      box-shadow: 0 0 24px rgba(249, 178, 51, 0.55);
+    }
+
+    nav {
+      display: flex;
+      gap: 16px;
+      font-size: 14px;
+    }
+
+    nav a {
+      color: var(--text-muted);
+      padding: 4px 0;
+    }
+
+    nav a:hover {
+      color: var(--text);
+    }
+
+    .btn-primary, .btn-outline {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 6px;
+      padding: 10px 18px;
+      border-radius: 999px;
+      font-size: 14px;
+      border: 1px solid transparent;
+      cursor: pointer;
+      transition: background var(--transition), color var(--transition), border-color var(--transition), transform var(--transition), box-shadow var(--transition);
+      white-space: nowrap;
+    }
+
+    .btn-primary {
+      background: linear-gradient(135deg, #f9b233, #ff5f8a);
+      color: #120f14;
+      font-weight: 600;
+      box-shadow: 0 12px 30px rgba(249, 178, 51, 0.28);
+    }
+
+    .btn-primary:hover {
+      transform: translateY(-1px);
+      box-shadow: 0 14px 40px rgba(249, 178, 51, 0.35);
+    }
+
+    .btn-outline {
+      border-color: rgba(245, 244, 250, 0.16);
+      color: var(--text);
+      background: rgba(10, 9, 12, 0.7);
+    }
+
+    .btn-outline:hover {
+      border-color: rgba(249, 178, 51, 0.6);
+      background: rgba(249, 178, 51, 0.08);
+    }
+
+    /* Hero */
+    .hero {
+      display: grid;
+      grid-template-columns: minmax(0, 1.35fr) minmax(0, 1fr);
+      gap: 32px;
+      padding: 32px 16px 40px;
+      border-radius: 24px;
+      background: radial-gradient(circle at 0% -20%, rgba(249, 178, 51, 0.22), transparent 54%),
+                  radial-gradient(circle at 90% 0%, rgba(255, 95, 138, 0.2), transparent 55%),
+                  rgba(11, 10, 14, 0.9);
+      border: 1px solid rgba(249, 178, 51, 0.25);
+      box-shadow:
+        0 24px 80px rgba(0, 0, 0, 0.75),
+        0 0 0 1px rgba(255, 255, 255, 0.02);
+    }
+
+    .hero-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 4px 10px;
+      border-radius: 999px;
+      background: rgba(12, 12, 18, 0.9);
+      border: 1px solid rgba(249, 178, 51, 0.6);
+      font-size: 11px;
+      color: var(--text-muted);
+      text-transform: uppercase;
+      letter-spacing: 0.12em;
+      margin-bottom: 12px;
+    }
+
+    .hero-badge span {
+      color: var(--accent);
+      font-weight: 600;
+    }
+
+    .hero h1 {
+      font-size: 32px;
+      line-height: 1.15;
+      margin-bottom: 14px;
+    }
+
+    .hero h1 span {
+      color: var(--accent);
+    }
+
+    .hero-subtitle {
+      font-size: 15px;
+      color: var(--text-muted);
+      margin-bottom: 18px;
+      max-width: 520px;
+    }
+
+    .hero-cta {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-bottom: 18px;
+    }
+
+    .hero-note {
+      font-size: 12px;
+      color: var(--text-muted);
+    }
+
+    .hero-note strong {
+      color: var(--accent);
+      font-weight: 600;
+    }
+
+    .hero-side {
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+      font-size: 13px;
+    }
+
+    .hero-card {
+      padding: 12px 14px;
+      border-radius: 16px;
+      background: rgba(8, 7, 10, 0.95);
+      border: 1px solid rgba(249, 178, 51, 0.18);
+    }
+
+    .hero-card h3 {
+      font-size: 13px;
+      text-transform: uppercase;
+      letter-spacing: 0.12em;
+      color: var(--accent);
+      margin-bottom: 6px;
+    }
+
+    .hero-card p {
+      color: var(--text-muted);
+      font-size: 13px;
+    }
+
+    .hero-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 10px;
+    }
+
+    .hero-kpi {
+      padding: 10px 12px;
+      border-radius: 12px;
+      background: rgba(16, 15, 20, 0.95);
+      border: 1px solid rgba(255, 255, 255, 0.05);
+      font-size: 12px;
+    }
+
+    .hero-kpi strong {
+      font-size: 14px;
+      color: var(--accent);
+      display: block;
+    }
+
+    /* Sections */
+    section {
+      margin-top: 40px;
+      padding: 24px 20px;
+      border-radius: var(--radius);
+      background: rgba(11, 10, 14, 0.9);
+      border: 1px solid rgba(255, 255, 255, 0.04);
+    }
+
+    section h2 {
+      font-size: 22px;
+      margin-bottom: 10px;
+    }
+
+    section p {
+      font-size: 14px;
+      color: var(--text-muted);
+      margin-bottom: 10px;
+    }
+
+    .tagline {
+      font-size: 13px;
+      text-transform: uppercase;
+      letter-spacing: 0.18em;
+      color: var(--accent);
+      margin-bottom: 6px;
+    }
+
+    ul {
+      list-style: none;
+      padding: 0;
+      margin: 10px 0 0;
+    }
+
+    li {
+      position: relative;
+      padding-left: 18px;
+      font-size: 14px;
+      color: var(--text-muted);
+      margin-bottom: 6px;
+    }
+
+    li::before {
+      content: "•";
+      position: absolute;
+      left: 4px;
+      top: 0;
+      color: var(--accent);
+    }
+
+    .columns {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 16px;
+      margin-top: 14px;
+    }
+
+    .card {
+      background: rgba(16, 15, 20, 0.95);
+      border-radius: 14px;
+      padding: 14px;
+      border: 1px solid rgba(255, 255, 255, 0.04);
+      font-size: 13px;
+    }
+
+    .card h3 {
+      font-size: 15px;
+      margin-bottom: 6px;
+      color: #ffffff;
+    }
+
+    .card span {
+      font-size: 12px;
+      color: var(--text-muted);
+    }
+
+    .pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      font-size: 12px;
+      padding: 3px 10px;
+      border-radius: 999px;
+      background: var(--accent-soft);
+      color: var(--accent);
+      margin-bottom: 8px;
+    }
+
+    .highlight {
+      color: var(--accent);
+      font-weight: 600;
+    }
+
+    .inline-kpi {
+      font-size: 13px;
+      color: var(--text-muted);
+    }
+
+    .inline-kpi strong {
+      color: var(--accent);
+    }
+
+    .note {
+      font-size: 12px;
+      color: var(--text-muted);
+      margin-top: 6px;
+    }
+
+    .cta-section {
+      text-align: center;
+      padding: 24px 18px 26px;
+      background: radial-gradient(circle at 10% 0, rgba(249, 178, 51, 0.3), transparent 60%),
+                  rgba(7, 6, 9, 0.96);
+      border: 1px solid rgba(249, 178, 51, 0.4);
+    }
+
+    .cta-section h2 {
+      margin-bottom: 10px;
+    }
+
+    .cta-section p {
+      max-width: 520px;
+      margin: 0 auto 16px;
+    }
+
+    .cta-section .hero-cta {
+      justify-content: center;
+      margin-bottom: 6px;
+    }
+
+    .footer-note {
+      font-size: 11px;
+      color: var(--text-muted);
+      margin-top: 10px;
+    }
+
+    @media (max-width: 900px) {
+      .hero {
+        grid-template-columns: minmax(0, 1fr);
+      }
+      .hero-side {
+        order: -1;
+      }
+      header.site-header {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 10px;
+      }
+      nav {
+        width: 100%;
+        justify-content: flex-start;
+        flex-wrap: wrap;
+      }
+      .columns {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+      }
+    }
+
+    @media (max-width: 640px) {
+      .hero {
+        padding: 20px 14px 22px;
+      }
+      .hero h1 {
+        font-size: 24px;
+      }
+      section {
+        padding: 18px 14px;
+      }
+      .columns {
+        grid-template-columns: minmax(0, 1fr);
+      }
+    }
+  </style>
+</head>
+<body>
+  <header class="site-header">
+    <div class="logo">
+      <div class="logo-mark">PM</div>
+      Pretty Model Studio
+    </div>
+    <nav>
+      <a href="#about">О студии</a>
+      <a href="#income">Заработок</a>
+      <a href="#plan">1000$ за 2 недели</a>
+      <a href="#apply">Стать моделью</a>
+    </nav>
+  </header>
+
+  <main>
+    <!-- Hero -->
+    <section class="hero" id="top">
+      <div>
+        <div class="hero-badge">
+          <span>Онлайн вебкам студия</span> • работа на дому для девушек
+        </div>
+        <h1>Работа <span>вебкам моделью</span> на дому<br>для девушек без опыта</h1>
+        <p class="hero-subtitle">
+          Pretty Model — онлайн студия, где каждая девушка может начать карьеру вебкам модели с нуля,
+          безопасно работать из дома и постепенно выйти на доход в сотни тысяч рублей в месяц.
+        </p>
+        <div class="hero-cta">
+          <a href="#apply" class="btn-primary">Стать вебкам моделью</a>
+          <a href="#apply" class="btn-outline">Написать и назначить звонок</a>
+        </div>
+        <p class="hero-note">
+          <strong>Удалённая работа для девушек</strong> с обучением, поддержкой и прозрачными выплатами.
+        </p>
+      </div>
+
+      <aside class="hero-side" aria-label="Краткие факты о заработке и условиях">
+        <div class="hero-card">
+          <h3>Заработок на старте</h3>
+          <p>
+            Новички без опыта обычно зарабатывают за первые 14 дней от 30&nbsp;000 до 60&nbsp;000 ₽.
+            Девушки с опытом легко выходят на 100&nbsp;000 ₽ и выше за тот же период.
+          </p>
+        </div>
+        <div class="hero-grid">
+          <div class="hero-kpi">
+            <strong>80% / каждый день</strong>
+            <span>В первые 2 недели — ежедневные выплаты до 80% от дохода.</span>
+          </div>
+          <div class="hero-kpi">
+            <strong>70–85% / постоянно</strong>
+            <span>После промо-периода — 70% каждые 2 недели с ростом до 85%.</span>
+          </div>
+          <div class="hero-kpi">
+            <strong>150–300 тыс. ₽</strong>
+            <span>Типичный диапазон дохода в первые 3 месяца при активной работе.</span>
+          </div>
+          <div class="hero-kpi">
+            <strong>до 1,5 млн ₽</strong>
+            <span>Заработок опытных моделей при 6–12 месяцах активной работы.</span>
+          </div>
+        </div>
+      </aside>
+    </section>
+
+    <!-- About / Why -->
+    <section id="about">
+      <div class="tagline">Почему это выгодная работа на дому</div>
+      <h2>Удалённая работа для девушек в Pretty Model</h2>
+      <p>
+        Pretty Model — онлайн вебкам студия, которая создаёт комфортные условия для работы из дома:
+        обучение для новичков, индивидуальное сопровождение и уважительное отношение к каждой модели.
+      </p>
+      <p>
+        Мы подойдём тебе, если ты ищешь стабильную <span class="highlight">удалённую работу для девушек</span>,
+        где можно развиваться, выстраивать личный график и при этом зарабатывать больше, чем на обычной офисной должности.
+      </p>
+
+      <div class="columns">
+        <article class="card">
+          <div class="pill">Без опыта</div>
+          <h3>Обучаем с нуля</h3>
+          <p>
+            Не нужен прошлый опыт работы вебкам моделью. Мы даём пошаговое обучение, помогаем с подачей,
+            контентом и распаковкой твоих сильных сторон.
+          </p>
+        </article>
+        <article class="card">
+          <div class="pill">Работа на дому</div>
+          <h3>Комфортный формат</h3>
+          <p>
+            Работаешь из дома, в удобное время и из привычной обстановки. Мы помогаем настроить свет,
+            фон, технику и продумать образ под тебя.
+          </p>
+        </article>
+        <article class="card">
+          <div class="pill">Высокие выплаты</div>
+          <h3>До 85% модели</h3>
+          <p>
+            В первые 14 дней — до 80% с ежедневными выплатами, затем 70% каждые две недели, с ростом
+            процента до 85% при активной работе.
+          </p>
+        </article>
+      </div>
+    </section>
+
+    <!-- Income stages -->
+    <section id="income">
+      <div class="tagline">Сколько зарабатывают вебкам модели</div>
+      <h2>Этапы роста дохода в Pretty Model</h2>
+      <p>
+        Заработок вебкам модели зависит от активности, соблюдения графика, качества шоу и того,
+        насколько ты готова вкладываться в развитие. Мы выделяем три ключевых этапа.
+      </p>
+
+      <div class="columns">
+        <article class="card">
+          <h3>1. Промо-период — первые 14 дней</h3>
+          <span>Старт для новичков и моделей с опытом</span>
+          <ul>
+            <li>Фокус на активном наборе аудитории и первых постоянников.</li>
+            <li>Новички зарабатывают за 2 недели примерно от 30&nbsp;000 до 60&nbsp;000 ₽.</li>
+            <li>Модели с опытом выходят на 100&nbsp;000 ₽ и выше за 14 дней.</li>
+            <li>Выплаты до 80% ежедневно в этот период.</li>
+          </ul>
+        </article>
+        <article class="card">
+          <h3>2. Первые 3 месяца</h3>
+          <span>Формирование стабильного дохода</span>
+          <ul>
+            <li>Дополнительное обучение, разбор шоу, помощь с форматом.</li>
+            <li>Наработка постоянной аудитории и более высокого среднего чека.</li>
+            <li>Типичный доход: от 150&nbsp;000 до 300&nbsp;000 ₽ в месяц при соблюдении расписания.</li>
+          </ul>
+        </article>
+        <article class="card">
+          <h3>3. Опытные модели</h3>
+          <span>Высокий чек и сильная аудитория</span>
+          <ul>
+            <li>Уверенная подача, развитые навыки продаж и своё узнаваемое шоу.</li>
+            <li>Высокая стоимость приватов и много постоянников.</li>
+            <li>Доход от 300&nbsp;000 до 1&nbsp;500&nbsp;000 ₽ в месяц при 6–12 месяцах активной работы.</li>
+          </ul>
+        </article>
+      </div>
+
+      <p class="note">
+        На рост дохода влияют опыт, качество картинки, количество подписчиков, рейтинг комнаты, категория,
+        уровень английского и твоя личная харизма. Наша задача — помочь тебе прокачать каждый из этих факторов.
+      </p>
+    </section>
+
+    <!-- Plan 1000$ -->
+    <section id="plan">
+      <div class="tagline">Пошаговый план</div>
+      <h2>Как заработать 1000$ за первые две недели</h2>
+      <p>
+        Заработать около 1000$ за первые 14 дней реально, если относиться к вебкам как к полноценной работе,
+        а не подработке. Ниже — структурированный план, основанный на опыте наставниц студии.
+      </p>
+
+      <article class="card">
+        <h3>1. Рабочие часы и расчёт дохода</h3>
+        <p class="inline-kpi">
+          <strong>Минимум:</strong> 5 дней в неделю по 5–6 часов (25–30 часов в неделю).<br>
+          <strong>Оптимум:</strong> 5–6 дней в неделю по 7–8 часов (35–48 часов в неделю).
+        </p>
+        <p>
+          Важно не просто быть онлайн, а активно вовлекать зрителей: работать с чатом, задавать вопросы,
+          инициировать игры, пробовать разные форматы шоу.
+        </p>
+        <p class="inline-kpi">
+          При активной подаче средний доход новенькой модели может быть на уровне 5–10$ в час.
+        </p>
+        <ul>
+          <li>6 часов в день → примерно 150–360$ в неделю.</li>
+          <li>8 часов в день → примерно 200–480$ в неделю.</li>
+        </ul>
+        <p class="note">
+          В первые 3–4 дня доход может быть ниже, но затем растёт за счёт постоянных зрителей и повторных платежей.
+        </p>
+      </article>
+
+      <article class="card">
+        <h3>2. Выбор времени для эфиров</h3>
+        <p>
+          Учитываем и комфорт для тебя, и активность платёжеспособной аудитории. В первую неделю
+          протестируй разные интервалы и посмотри, когда у тебя больше донатов и приватов.
+        </p>
+        <ul>
+          <li>Ночная смена не единственный вариант — раннее утро по Москве совпадает с поздним вечером в США.</li>
+          <li>Пятница вечер, суббота и воскресенье почти всегда дают повышенную активность.</li>
+          <li>Определив «своё» время, важно придерживаться расписания, чтобы зрители знали, когда ты онлайн.</li>
+        </ul>
+      </article>
+
+      <article class="card">
+        <h3>3. Цены и первый чек</h3>
+        <p>
+          На старте важно не ставить слишком низкие и слишком высокие цены. Мы помогаем подобрать
+          комфортную вилку под твой формат и уровень откровенности.
+        </p>
+        <ul>
+          <li>Слишком низкие цены «приучают» аудиторию платить мало и плохо реагировать на повышение.</li>
+          <li>Слишком высокие цены могут отпугнуть новых зрителей и замедлить старт.</li>
+          <li>На первых этапах администратор помогает выставить цены и даёт обратную связь по их корректировке.</li>
+        </ul>
+      </article>
+
+      <article class="card">
+        <h3>4. Первое впечатление и подача</h3>
+        <p>
+          Вебкам — это не только внешность, но и энергия, образ и то, как ты выстраиваешь общение.
+          Чем интереснее ты на старте, тем легче собирать свою аудиторию.
+        </p>
+        <ul>
+          <li>Картинка: хороший свет, аккуратный фон, приятный ракурс.</li>
+          <li>Образ: выбери стиль, который подчёркивает твою индивидуальность.</li>
+          <li>Харизма: улыбайся, задавай вопросы, будь включённой в диалог.</li>
+          <li>Игровые элементы: мини‑игры, челленджи, тематические эфиры, косплей.</li>
+        </ul>
+        <p class="note">
+          Если ты сумела зацепить зрителей в первые 2–3 дня, они часто остаются с тобой надолго
+          и становятся постоянниками.
+        </p>
+      </article>
+
+      <article class="card">
+        <h3>5. Как выделиться среди других моделей</h3>
+        <ul>
+          <li>Оригинальная подача и «фишка» — акцент, манера говорить, любимые темы.</li>
+          <li>Живая энергия — зрители чувствуют, когда модель по‑настоящему им рада.</li>
+          <li>Личный контакт — обращайся по имени, благодари за поддержку, формируй атмосферу «тут тебя ждут».</li>
+          <li>Профиль с характером — интересное описание, чёткие цели и узнаваемый визуал.</li>
+        </ul>
+      </article>
+
+      <article class="card">
+        <h3>6. Реальные кейсы новичков</h3>
+        <p class="inline-kpi"><strong>Кейс 1. «Виви» — ~1100$ за 14 дней</strong></p>
+        <ul>
+          <li>Работала 6–8 часов в день в раннее утро по МСК.</li>
+          <li>Образ «девушка-соседка» и уютная атмосфера в кадре.</li>
+          <li>Постоянные мини‑игры, лёгкая флиртующая подача и истории из жизни.</li>
+        </ul>
+        <p class="inline-kpi"><strong>Кейс 2. «Китти» — ~980$ за две недели</strong></p>
+        <ul>
+          <li>Чёткое расписание: 14:00–23:00 по МСК без выходных в первые 14 дней.</li>
+          <li>Динамичная подача — почти весь эфир проводила стоя, много двигалась.</li>
+          <li>Очень активна в чате, постоянно заводила темы для общения.</li>
+        </ul>
+        <p class="note">
+          Общий вывод наставников: успешные модели работают от 6 часов в день и от 5 дней в неделю,
+          чётко соблюдают расписание и активно общаются с аудиторией, а не просто «сидят в кадре».
+        </p>
+      </article>
+
+      <p class="note">
+        Первые две недели — решающие. Чем больше энергии и дисциплины ты вкладываешь в этот период,
+        тем быстрее выходишь на стабильный высокий доход и комфортный график.
+      </p>
+    </section>
+
+    <!-- CTA -->
+    <section class="cta-section" id="apply">
+      <div class="tagline">Готова изменить свою жизнь</div>
+      <h2>Стать вебкам моделью в Pretty Model</h2>
+      <p>
+        Если ты хочешь финансовой свободы, удалённой работы на дому и готова активно развиваться,
+        наша онлайн вебкам студия поможет пройти путь от первых 30&nbsp;000 ₽ до сотен тысяч в месяц.
+      </p>
+      <div class="hero-cta">
+        <a href="https://pretty-model.studio/" target="_blank" rel="noopener noreferrer" class="btn-primary">
+          Оставить заявку на сайте
+        </a>
+        <a href="https://pretty-model.studio/#contacts" target="_blank" rel="noopener noreferrer" class="btn-outline">
+          Написать в мессенджер
+        </a>
+      </div>
+      <p class="footer-note">
+        Вебкам модель — это реальная профессия с высоким доходом и гибким графиком.
+        Мы создаём безопасные условия, обучаем и поддерживаем тебя на каждом этапе.
+      </p>
+    </section>
+  </main>
+</body>
+</html>
